@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard AI",
+  "description": "Detect AI-generated phishing emails with explainable weighted scoring, colour-coded risk dots, Gmail read-only scanning, Chrome Extension, and Marley evidence assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
